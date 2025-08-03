@@ -1,0 +1,755 @@
+body {
+    margin: 0;
+}
+
+/*HEADER*/
+header {
+    width: 100%;
+    height: 42px;
+    background-color: white;
+
+}
+
+.header-container {
+    width: 73%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-container p {
+    font-size: 12px;
+    font-weight: 400;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+/*NAV*/
+nav {
+    width: 100%;
+    height: 128px;
+}
+
+.nav-container {
+    width: 68%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav p {
+    font-size: 12px;
+    line-height: 1.3333733333;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    display: block;
+    margin: 0;
+    color: var(--chapternav-link-color);
+}
+
+.phone-models {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*Ribbon*/
+.ribbon-container {
+    background-color: #F5F5F7;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--ribbon-text-color);
+}
+
+.ribbon-container p {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+/*HERO*/
+.hero {
+    width: 100%;
+}
+
+.iphone-title-container {
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 85px;
+}
+
+.iphone-title-container h1 {
+    font-size: 80px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.iphone-title-container h3 {
+    font-size: 28px;
+    line-height: 1.1428571429;
+    font-weight: 600;
+    letter-spacing: .007em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+/*HERO VIDEO*/
+.video-container {
+    width: 87.5%;
+    height: 80vh;
+    min-height: 680px;
+    margin: 0 auto;
+    margin-top: 30px;
+    border-radius: 40px;
+    position: relative;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+    position: absolute;
+}
+
+.play-button {
+    background-image: url(./images/playbutton.png);
+    width: 35px;
+    height: 34.5px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 50%;
+
+    position: sticky;
+    margin-left: auto;
+    margin-bottom: 38px;
+    top: 38rem;
+    right: 8.5rem;
+}
+
+/*GET TO KNOW IPHONE */
+.know-iphone {
+    margin: 85px 0;
+}
+
+.know-iphone-title-container {
+    height: 150px;
+    display: flex;
+    padding: 0 85px;
+}
+
+.know-iphone h1 {
+    font-size: 54px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.know-iphone-main-container {
+    display: flex;
+    padding: 20px 0;
+    padding-left: 87px;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.know-iphone-cards {
+    height: 681px;
+    width: 372px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.know-iphone-cards:hover {
+    transform: scale(1.02);
+}
+
+/*PHONES EXPLORE*/
+.phones {
+    background-color: #F5F5F7;
+    height: 1410px;
+    padding-top: 8rem;
+    padding-bottom: 6rem;
+}
+
+.phones-title-container {
+    display: flex;
+    height: 50px;
+    width: 88%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.phones-title-container h1 {
+    font-size: 50px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.phones-title-container a {
+    text-decoration: none;
+    color: #0066CC;
+}
+
+.phones-title-container span:hover {
+    text-decoration: underline;
+}
+
+.phone-contents {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-left: 165px;
+    padding-right: 200px;
+    padding-top: 90px;
+    overflow-x: auto;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.inner-container {
+    display: flex;
+    gap: 190px;
+    padding-bottom: 54px;
+}
+
+.phone-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.phone-img {
+    height: 262px;
+    width: 206px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+}
+
+.phone-img:hover {
+    transform: scale(1.01);
+}
+
+.phone-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 215px;
+}
+
+.phone-colors {
+    height: 24px;
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+.colors {
+    height: 12px;
+    border-radius: 12px;
+    aspect-ratio: 1;
+    border-top: 0.5px solid rgba(0, 0, 0, 0.2);
+    border-left: 0.5px solid rgba(0, 0, 0, 0.2);
+}
+
+.phone-details-title {
+    font-size: 28px;
+    line-height: 1.1428571429;
+    font-weight: 600;
+    letter-spacing: .007em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    margin-bottom: 0px;
+    margin-top: 20px;
+}
+
+.phone-details-moto {
+    font-size: 17px;
+    line-height: 1.4705882353;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    margin-bottom: 0px;
+}
+
+.phone-details-price {
+    font-size: 17px;
+    line-height: 1.4705882353;
+    font-weight: 600;
+    letter-spacing: -0.022em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    margin-top: 12px;
+    margin-bottom: 0px;
+}
+
+.phone-details-actions {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    align-items: center;
+}
+
+.phone-details-actions button {
+    font-size: 16px;
+    line-height: 1.1764805882;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+
+    background: #0076DF;
+    color: white;
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: 20px;
+}
+
+.phone-details-actions a {
+    text-decoration: none;
+    color: #0066CC;
+}
+
+.phone-details-actions a:hover {
+    text-decoration: underline;
+}
+
+.specs-cards {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 114px;
+}
+
+.phone-details hr {
+    width: 679%;
+    height: 1px;
+    border: none;
+    background-color: #ccc;
+    margin: 5rem 0;
+    align-self: stretch;
+    margin-top: 4rem;
+}
+
+.specs-cards p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.3333733333;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.specs-cards span {
+    display: block;
+}
+
+.specs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.specs-null {
+    height: 72px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.specs p {
+    text-align: center;
+}
+
+.specs-null p {
+    font-size: 17px;
+    line-height: 1.1904761905;
+    font-weight: 600;
+    letter-spacing: .011em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+/*WHY IPHONE*/
+.why-iphone {
+    padding: 85px 0;
+    background-color: #F5F5F7;
+}
+
+.why-iphone-title-container {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 85px;
+}
+
+.why-iphone-title-container a {
+    text-decoration: none;
+    color: #0066CC;
+}
+
+.why-iphone-title-container span:hover {
+    text-decoration: underline;
+}
+
+.why-iphone h1 {
+    font-size: 54px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.why-iphone-main-container {
+    display: flex;
+    padding: 20px 0;
+    padding-left: 87px;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.why-iphone-cards {
+    height: 316px;
+    width: 372px;
+    border-radius: 28px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.why-iphone-cards:hover {
+    transform: scale(1.02);
+}
+
+/*ESSENTIALS SECTION*/
+.essential-iphone {
+    padding: 85px 0;
+}
+
+.essential-iphone-title-container {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 85px;
+}
+
+.essential-iphone-title-container a,
+.essential-iphone-contents a {
+    text-decoration: none;
+    color: #0066CC;
+}
+
+.essential-iphone-title-container span:hover,
+.essential-iphone-contents span:hover {
+    text-decoration: underline;
+}
+
+.essential-iphone h1 {
+    font-size: 54px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.essential-iphone-main-container {
+    display: flex;
+    padding: 20px 0;
+    padding-left: 87px;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.essential-iphone-contents {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.essential-iphone-contents h3 {
+    font-size: 28px;
+    line-height: 1.1428571429;
+    font-weight: 600;
+    letter-spacing: .007em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: #1D1D1F;
+    margin-bottom: 0;
+}
+
+.essential-iphone-contents p {
+    font-size: 17px;
+    line-height: 1.2353641176;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    text-align: center;
+}
+
+.essential-iphone-cards {
+    background-color: #F5F5F7;
+    height: 597px;
+    width: 587px;
+    border-radius: 28px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding-top: 25px;
+}
+
+/*SIGNIFICANT SECTION*/
+.significant-iphone {
+    padding: 85px 0;
+}
+
+.significant-iphone-title-container {
+    height: 150px;
+    padding: 0 85px;
+}
+
+
+.significant-iphone h1 {
+    font-size: 54px;
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.significant-iphone-main-container {
+    display: flex;
+    justify-content: center;
+}
+
+.significant-iphone-card {
+    width: 1195px;
+    height: 784px;
+    background-color: #F5F5F7;
+    border-radius: 30px;
+    display: flex;
+}
+
+.significant-iphone-text {
+    width: 43%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.significant-iphone-text .sub-container {
+    width: 64%;
+    height: 70%;
+}
+
+.card-text-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-text-container label {
+    transition: rotar;
+    transform: rotate;
+    transform: rotate(90deg) scaleY(1.5);
+    font-size: 26px;
+    color: #717176;
+    cursor: pointer;
+}
+
+.significant-iphone-text h3 {
+    font-size: 25.5px;
+    line-height: 1.1666666667;
+    font-weight: 600;
+    letter-spacing: .009em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    border-color: var(--accordion-border-color);
+    color: rgb(29, 29, 31);
+}
+
+.significant-iphone-text p {
+    font-size: 17px;
+    line-height: 1.4705882353;
+    font-weight: 400;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: rgb(29, 29, 31);
+}
+
+.significant-iphone-img {
+    background-image: url(./images/significant/significant.jpg);
+    width: 57%;
+    height: 80%;
+    margin: auto;
+}
+
+
+/*JUST BEFORE FOOTER*/
+.before-footer {
+    height: 715px;
+    background: linear-gradient(to bottom, #F5F5F7, white);
+    padding-top: 130px;
+    padding: 130px 100px 0 100px;
+}
+
+.before-footer-main-container {
+    display: flex;
+    gap: 65px;
+}
+
+.before-footer h2 {
+    font-size: 56px;
+    line-height: 1.0714285714;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.before-footer-main-container h3 {
+    color: #6e6e73;
+    font-size: 17px;
+    line-height: 1.2353641176;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.main-options {
+    font-size: 28px;
+    line-height: 1.1428571429;
+    font-weight: 600;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: #333336;
+    margin: 15px 0;
+}
+
+.other-options {
+    font-size: 16px;
+    line-height: 1.2353641176;
+    letter-spacing: -0.022em;
+    font-weight: 600;
+    color: #333336;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+/*FOOTER*/
+footer {
+    background-color: #F5F5F7;
+    padding-top: 15px;
+}
+
+.footer-container {
+    width: 72%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.foot-notes {
+    margin-bottom: 2rem;
+}
+
+.foot-notes a {
+    color: rgba(0, 0, 0, 0.56);
+}
+
+.footer-container ol {
+    font-size: 12px;
+    line-height: 1.3333733333;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: rgba(0, 0, 0, 0.56);
+}
+
+.iphone-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.other-nav-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.other-nav-cards {
+    display: flex;
+    gap: 11px;
+    flex-direction: column;
+}
+
+.other-nav-cards p {
+    color: #393939;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.other-nav-cards a {
+    text-decoration: none;
+    color: #5A5A5B;
+    font-size: 12px;
+}
+
+.other-nav-cards a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    height: 1px;
+    background-color: rgb(205, 205, 207);
+    border: none;
+    margin: 12px 0;
+}
+
+.footer-text {
+    color: rgb(109, 109, 109);
+    font-size: 12px;
+}
+
+.copyright-text {
+    color: rgb(109, 109, 109);
+    font-size: 12px;
+    display: inline;
+}
+
+.copyright-section {
+    margin-bottom: 20px;
+}
+
+.copyright-section a,
+.copyright-section span {
+    color: rgb(109, 109, 109);
+    font-size: 12px;
+}
